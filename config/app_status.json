@@ -2,20 +2,20 @@
   "locked": false,
   "forceUpdate": false,
   "minVersion": 20,
-  "latestVersionCode": 29,
-  "latestVersionName": "3.2.4",
-  "apkUrl": "https://github.com/Bmak7/Ana-Stream-Releases/releases/download/v3.2.4/app-release.apk",
+  "latestVersionCode": 30,
+  "latestVersionName": "3.2.5",
+  "apkUrl": "https://github.com/Bmak7/Ana-Stream-Releases/releases/download/v3.2.5/app-release.apk",
   "buttonText": "Update Now",
   "buttonUrl": "https://www.anastream.app",
-  "releaseNotes": "• Import local subtitles (.srt, .vtt, .ass, .ssa, .sub, .zip) with automatic Arabic encoding detection\n• 1-Tap Subtitle Sync Studio: ±0.1s/±0.5s nudges, framerate presets & tap-to-voice line alignment\n• Botanical Cinema v2 UI, Live TV & OscarTV/YacineTV streaming reliability upgrades\n• Cross-platform App Gate & Update Center across Android, Windows Desktop & VIDAA TV",
+  "releaseNotes": "• All-New YouTube & Music Hub: Shorts feed, channel & playlist browsers, comments, smart recommendations, and upgraded background audio queue\n• New Global Sources & Extractors: added PrimeWire and XdMovies (4K/1080p Movies, Series & Anime) with HubCloud multi-mirror extraction\n• Upgraded NewPipe engine (v0.27.1), faster search suggestions, Cloudflare solver & playback stability improvements",
   "update": {
     "en": {
-      "title": "AnaStream 3.2.4 Available",
-      "message": "Optional update with Local Subtitle Import, 1-Tap Subtitle Sync Studio, Botanical Cinema v2 UI, and Live TV fixes."
+      "title": "AnaStream 3.2.5 Available",
+      "message": "Optional update adding the redesigned YouTube & Music Hub (Shorts, Channels, Playlists & Smart Queue), PrimeWire & XdMovies sources, and playback fixes."
     },
     "ar": {
-      "title": "تحديث أنا ستريم 3.2.4 متاح الآن",
-      "message": "تحديث اختياري جديد يضيف استيراد الترجمة من الجهاز، ومزامنة الصوت بضغطة واحدة، وتصميم سينمائي محدّث وإصلاحات البث المباشر."
+      "title": "تحديث أنا ستريم 3.2.5 متاح الآن",
+      "message": "تحديث اختياري جديد يضيف مركز يوتيوب والموسيقى المتكامل (Shorts والقنوات وقوائم التشغيل)، ومصدري PrimeWire وXdMovies بجودة عالية، وتحسينات الأداء."
     }
   },
   "windows": {
