@@ -2,20 +2,20 @@
   "locked": false,
   "forceUpdate": false,
   "minVersion": 20,
-  "latestVersionCode": 30,
-  "latestVersionName": "3.2.5",
-  "apkUrl": "https://github.com/Bmak7/Ana-Stream-Releases/releases/download/v3.2.5/app-release.apk",
+  "latestVersionCode": 31,
+  "latestVersionName": "3.2.6",
+  "apkUrl": "https://github.com/Bmak7/Ana-Stream-Releases/releases/download/v3.2.6/app-release.apk",
   "buttonText": "Update Now",
   "buttonUrl": "https://www.anastream.app",
-  "releaseNotes": "• All-New YouTube & Music Hub: Shorts feed, channel & playlist browsers, comments, smart recommendations, and upgraded background audio queue\n• New Global Sources & Extractors: added PrimeWire and XdMovies (4K/1080p Movies, Series & Anime) with HubCloud multi-mirror extraction\n• Upgraded NewPipe engine (v0.27.1), faster search suggestions, Cloudflare solver & playback stability improvements",
+  "releaseNotes": "• New Source — GENRAL TV: Live TV channels, today's football match scoreboards, 4K/FHD quality badges, and Movies & Series VOD catalogs\n• Upgraded Prime TV & Yacine TV: enhanced Live & VOD catalogs, multi-server playback failover, and smart Yacine API domain routing\n• Family-Safe Browsing & Player Upgrades: automatic explicit-content filtering across providers, upgraded PackedPlayer video extraction, and UI & playback refinements",
   "update": {
     "en": {
-      "title": "AnaStream 3.2.5 Available",
-      "message": "Optional update adding the redesigned YouTube & Music Hub (Shorts, Channels, Playlists & Smart Queue), PrimeWire & XdMovies sources, and playback fixes."
+      "title": "AnaStream 3.2.6 Available",
+      "message": "Optional update adding GENRAL TV (Live Channels, Today's Matches & VOD), upgraded Prime TV & Yacine TV routing, provider-wide safe content filtering, and player improvements."
     },
     "ar": {
-      "title": "تحديث أنا ستريم 3.2.5 متاح الآن",
-      "message": "تحديث اختياري جديد يضيف مركز يوتيوب والموسيقى المتكامل (Shorts والقنوات وقوائم التشغيل)، ومصدري PrimeWire وXdMovies بجودة عالية، وتحسينات الأداء."
+      "title": "تحديث أنا ستريم 3.2.6 متاح الآن",
+      "message": "تحديث اختياري جديد يضيف مصدر GENRAL TV (القنوات المباشرة ومباريات اليوم والأفلام والمسلسلات)، وتحسينات شاملة لمصدري Prime TV وYacine TV، وتصفية المحتوى غير اللائق وتحسينات المشغّل."
     }
   },
   "windows": {
