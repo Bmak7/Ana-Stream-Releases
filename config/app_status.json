@@ -2,20 +2,20 @@
   "locked": false,
   "forceUpdate": false,
   "minVersion": 20,
-  "latestVersionCode": 31,
-  "latestVersionName": "3.2.6",
-  "apkUrl": "https://github.com/Bmak7/Ana-Stream-Releases/releases/download/v3.2.6/app-release.apk",
+  "latestVersionCode": 32,
+  "latestVersionName": "3.3.0",
+  "apkUrl": "https://github.com/Bmak7/Ana-Stream-Releases/releases/download/v3.3.0/app-release.apk",
   "buttonText": "Update Now",
   "buttonUrl": "https://www.anastream.app",
-  "releaseNotes": "• New Source — GENRAL TV: Live TV channels, today's football match scoreboards, 4K/FHD quality badges, and Movies & Series VOD catalogs\n• Upgraded Prime TV & Yacine TV: enhanced Live & VOD catalogs, multi-server playback failover, and smart Yacine API domain routing\n• Family-Safe Browsing & Player Upgrades: automatic explicit-content filtering across providers, upgraded PackedPlayer video extraction, and UI & playback refinements",
+  "releaseNotes": "• Android Extensions: add and update source providers without another app update; all built-in sources remain available.\n• Settings → Extensions → Refresh now, then choose Open Media, EgyWatch or Five TV from the source picker.\n• Five TV v2 includes the video-link fix. Automatic provider checks run at startup and about every six hours while online; Android may defer background work.\n• Manage individual providers, automatic updates and trusted custom repositories in Extensions.",
   "update": {
     "en": {
-      "title": "AnaStream 3.2.6 Available",
-      "message": "Optional update adding GENRAL TV (Live Channels, Today's Matches & VOD), upgraded Prime TV & Yacine TV routing, provider-wide safe content filtering, and player improvements."
+      "title": "AnaStream 3.3.0 — Extensions",
+      "message": "Install this update once for independent source updates. Open Settings → Extensions → Refresh now, then choose Open Media, EgyWatch or Five TV. Built-in sources remain available. Five TV v2 includes the video-link fix."
     },
     "ar": {
-      "title": "تحديث أنا ستريم 3.2.6 متاح الآن",
-      "message": "تحديث اختياري جديد يضيف مصدر GENRAL TV (القنوات المباشرة ومباريات اليوم والأفلام والمسلسلات)، وتحسينات شاملة لمصدري Prime TV وYacine TV، وتصفية المحتوى غير اللائق وتحسينات المشغّل."
+      "title": "أنا ستريم 3.3.0 — إضافات المصادر",
+      "message": "ثبّت التحديث مرة واحدة لتحديث المصادر بشكل مستقل. افتح الإعدادات ← الإضافات ← تحديث الآن، ثم اختر Open Media أو EgyWatch أو Five TV. جميع المصادر المدمجة تبقى متاحة، ويتضمن Five TV v2 إصلاح جلب روابط الفيديو."
     }
   },
   "windows": {
